@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=StarCraft II
+Exec=env "WINEPREFIX=/home/marc/Games/battlenet" wine "C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\Start Menu\\\\Programs\\\\StarCraft II\\\\StarCraft II.lnk"
+Type=Application
+StartupNotify=true
+Path=/home/marc/Games/battlenet/drive_c/Program Files (x86)/StarCraft II
+Icon=5F50_StarCraft II.0
+StartupWMClass=starcraft ii.exe

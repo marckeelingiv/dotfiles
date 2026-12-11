@@ -39,6 +39,20 @@ do
 end
 -- fathom: end
 
+-- Work around Omarchy's directional monitor lookup returning nil.
+-- The DisplayPort HP 27er is the left-hand display.
+o.rebind("SUPER + SHIFT + CTRL + LEFT", "Move window to left monitor",
+  hl.dsp.window.move({ monitor = "desc:Hewlett Packard HP 27er 3CM73112YP" }))
+-- HDMI-A-1 is the right-hand display.
+o.rebind("SUPER + SHIFT + CTRL + RIGHT", "Move window to right monitor",
+  hl.dsp.window.move({ monitor = "HDMI-A-1" }))
+
 -- Replace Omarchy's Voxtype dictation toggle with Handy.
 hl.unbind("SUPER + CTRL + X")
 o.bind("SUPER + CTRL + X", "Handy dictation", "handy --toggle-transcription")
+
+-- Dictation keys from before Alt + Space and Right Alt became the defaults.
+-- Remove these lines to give the keys back to applications.
+if o.dictation_installed and o.dictation_installed() then
+  o.bind_hold("F9", "Start dictation (push-to-talk)", "omarchy-dictation start", "Stop dictation (push-to-talk)", "omarchy-dictation stop")
+end

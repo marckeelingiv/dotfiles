@@ -1,0 +1,9 @@
+[Unit]
+Description=Sync Modern Obituary Safari evidence and recordings with Google Drive
+
+[Service]
+Type=oneshot
+UMask=0077
+TimeoutStartSec=30min
+ExecStart=/usr/bin/rclone --config=%h/.config/rclone/rclone.conf copy mod-obit-evidence:recordings %h/Downloads/tmp/logs-organized/recordings --drive-root-folder-id=1Iq8N9Leio1LiQ3gaxzNKBYPdcum-eX0w --ignore-existing --drive-skip-gdocs --log-level=INFO
+ExecStart=/usr/bin/rclone --config=%h/.config/rclone/rclone.conf copy %h/Downloads/tmp/logs-organized/ mod-obit-evidence: --drive-root-folder-id=1Iq8N9Leio1LiQ3gaxzNKBYPdcum-eX0w --exclude=__pycache__/** --exclude=*.pyc --exclude=.git/** --exclude=.env --exclude=.env.* --exclude=rclone.conf --exclude=*.pem --exclude=*.key --log-level=INFO

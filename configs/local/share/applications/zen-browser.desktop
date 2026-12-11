@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Zen Browser
+Exec=/opt/zen-browser/zen %u
+Icon=/opt/zen-browser/browser/chrome/icons/default/default128.png
+Type=Application
+Categories=Network;WebBrowser;
+MimeType=text/html;text/xml;application/xhtml+xml;x-scheme-handler/http;x-scheme-handler/https;
+StartupWMClass=zen-browser

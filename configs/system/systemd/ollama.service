@@ -1,0 +1,14 @@
+[Unit]
+Description=Ollama Service
+After=network-online.target
+
+[Service]
+ExecStart=/usr/local/bin/ollama serve
+User=ollama
+Group=ollama
+Restart=always
+RestartSec=3
+Environment="PATH=/home/marc/.local/share/mise/installs/flutter/3.41.9-stable/bin:/home/marc/.local/share/mise/installs/node/26.1.0/bin:/home/marc/.local/share/omarchy/bin:/home/marc/.local/share/mise/shims:/home/marc/.local/share/omarchy/bin:/home/marc/.cargo/bin:/home/marc/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/marc/.local/bin:/home/marc/.local/bin"
+
+[Install]
+WantedBy=default.target

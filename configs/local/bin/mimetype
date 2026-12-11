@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+case "$1" in
+    -v|-V|--version)
+        echo "mimetype 0.1 (gio wrapper)"
+        exit 0
+        ;;
+    -h|--help)
+        echo "Usage: mimetype [options] [files...]"
+        exit 0
+        ;;
+esac
+
+brief=0
+args=()
+for arg in "$@"; do
+    case "$arg" in
+        -b|--brief)
+            brief=1
+            ;;
+        -d|--dereference)
+            ;;
+        *)
+            args+=("$arg")
+            ;;
+    esac
+done
+
+for file in "${args[@]}"; do
+    if [[ ! -e "$file" && ! -L "$file" ]]; then
+        echo "mimetype: $file: No such file or directory" >&2
+        exit 1
+    fi
+    mime=$(gio info -a "standard::content-type" "$file" 2>/dev/null | awk -F': ' '/standard::content-type:/ {print $2}')
+    if [[ -z "$mime" ]]; then
+        mime=$(/usr/bin/file --brief --dereference --mime-type "$file" 2>/dev/null || echo "application/octet-stream")
+    fi
+    if [[ $brief -eq 1 ]]; then
+        echo "$mime"
+    else
+        echo "$file: $mime"
+    fi
+done

@@ -1,0 +1,289 @@
+{
+  "recent_sessions": [
+    "/home/marc/orca/projects/MarcCraft/projects/de-for-fun/ep02-trino-parallel/audio/ep02-sound-mix.scraft"
+  ],
+  "docking": {
+    "version": 4,
+    "layout": {
+      "root": {
+        "Split": {
+          "axis": "X",
+          "size": {
+            "FixedFirst": 168.0
+          },
+          "first": {
+            "Dock": {
+              "side": "Start",
+              "columns": [
+                {
+                  "groups": [
+                    {
+                      "panels": [
+                        "tracks"
+                      ],
+                      "active": 0,
+                      "minimized": false,
+                      "height": null
+                    }
+                  ],
+                  "width": 168.0,
+                  "iconic": false,
+                  "iconic_width": null
+                }
+              ]
+            }
+          },
+          "second": {
+            "Split": {
+              "axis": "X",
+              "size": {
+                "FixedSecond": 230.0
+              },
+              "first": {
+                "Tabs": {
+                  "panels": [
+                    "canvas"
+                  ],
+                  "active": 0
+                }
+              },
+              "second": {
+                "Dock": {
+                  "side": "End",
+                  "columns": [
+                    {
+                      "groups": [
+                        {
+                          "panels": [
+                            "clips"
+                          ],
+                          "active": 0,
+                          "minimized": false,
+                          "height": null
+                        }
+                      ],
+                      "width": 230.0,
+                      "iconic": false,
+                      "iconic_width": null
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "floating": []
+    },
+    "hidden": [
+      [
+        "memory",
+        {
+          "floating": [
+            160.0,
+            120.0,
+            480.0,
+            280.0
+          ],
+          "anchor": null,
+          "placement": {
+            "Tab": {
+              "before": null
+            }
+          },
+          "size": null,
+          "stack": null,
+          "sibling": [],
+          "group": null
+        }
+      ],
+      [
+        "history",
+        {
+          "floating": [
+            680.0,
+            120.0,
+            260.0,
+            300.0
+          ],
+          "anchor": null,
+          "placement": {
+            "Tab": {
+              "before": null
+            }
+          },
+          "size": null,
+          "stack": null,
+          "sibling": [],
+          "group": null
+        }
+      ],
+      [
+        "midi",
+        {
+          "floating": null,
+          "anchor": "canvas",
+          "placement": {
+            "Split": "Bottom"
+          },
+          "size": {
+            "FixedSecond": 346.0
+          },
+          "stack": null,
+          "sibling": [
+            "canvas"
+          ],
+          "group": null
+        }
+      ]
+    ]
+  },
+  "mix_docking": {
+    "version": 4,
+    "layout": {
+      "root": {
+        "Split": {
+          "axis": "X",
+          "size": {
+            "FixedFirst": 168.0
+          },
+          "first": {
+            "Dock": {
+              "side": "Start",
+              "columns": [
+                {
+                  "groups": [
+                    {
+                      "panels": [
+                        "tracks"
+                      ],
+                      "active": 0,
+                      "minimized": false,
+                      "height": null
+                    }
+                  ],
+                  "width": 168.0,
+                  "iconic": false,
+                  "iconic_width": null
+                }
+              ]
+            }
+          },
+          "second": {
+            "Tabs": {
+              "panels": [
+                "canvas"
+              ],
+              "active": 0
+            }
+          }
+        }
+      },
+      "floating": [
+        {
+          "id": 1,
+          "panels": [
+            "memory"
+          ],
+          "active": 0,
+          "rect": [
+            160.0,
+            120.0,
+            480.0,
+            280.0
+          ]
+        },
+        {
+          "id": 2,
+          "panels": [
+            "history"
+          ],
+          "active": 0,
+          "rect": [
+            680.0,
+            120.0,
+            260.0,
+            300.0
+          ]
+        }
+      ]
+    },
+    "hidden": []
+  },
+  "docking_version": 1,
+  "window": "Edit",
+  "show_tracks_list": true,
+  "show_clip_list": true,
+  "show_transport": false,
+  "show_memory_locations": false,
+  "show_big_counter": false,
+  "show_undo_history": false,
+  "show_session_info": false,
+  "show_audio_health": false,
+  "show_about": false,
+  "show_midi_editor": false,
+  "show_universe": false,
+  "narrow_mix": false,
+  "mix_views": [
+    "inserts_ae",
+    "sends_ae",
+    "io",
+    "color"
+  ],
+  "edit_views": [
+    "color"
+  ],
+  "track_tint": 0.5,
+  "plugin_windows": [],
+  "audiosuite": null,
+  "status": "",
+  "show_automation": false,
+  "show_color_palette": false,
+  "show_disk_usage": false,
+  "show_system_usage": false,
+  "show_task_manager": false,
+  "show_metadata": false,
+  "show_event_list": false,
+  "show_midi_keyboard": false,
+  "show_workspace": false,
+  "show_configurations": false,
+  "show_playback_engine": false,
+  "show_preferences": false,
+  "preferences_page": "display",
+  "preferences_window_pos": null,
+  "reduce_visual_effects": "never",
+  "undo_levels": 64,
+  "sends_default": "-inf",
+  "audio": {
+    "system": null,
+    "output": null,
+    "input": null,
+    "sample_rate": null,
+    "buffer_size": null
+  },
+  "mix_separate": false,
+  "show_io_setup": false,
+  "show_shortcuts": false,
+  "show_clip_effects": false,
+  "show_beat_detective": false,
+  "show_tempo_ops": false,
+  "show_time_ops": false,
+  "show_midi_ops": false,
+  "show_rtp": false,
+  "show_score": false,
+  "show_search": false,
+  "show_video": false,
+  "show_video_universe": false,
+  "video_burn_in": false,
+  "workspace_dir": "",
+  "configurations": [],
+  "language": "en",
+  "theme": "dark",
+  "window_size": [
+    1910.0,
+    1008.0
+  ],
+  "window_maximized": false,
+  "ui_scale": 1.0,
+  "midi_inputs_off": []
+}

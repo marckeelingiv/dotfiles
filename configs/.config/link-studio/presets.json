@@ -1,0 +1,150 @@
+{
+  "default_index": null,
+  "presets": [
+    {
+      "name": "Default",
+      "values": {
+        "anti_flicker": 3,
+        "audio_mode": "voice_focus",
+        "auto_exposure": true,
+        "brightness": 60,
+        "contrast": 53,
+        "exposure_compensation": 55,
+        "focus": 95,
+        "focus_auto": 1,
+        "framing": "half_body",
+        "gesture_zoom": true,
+        "hdr": true,
+        "hue": 0,
+        "iso": 253,
+        "mirror": false,
+        "mode": "tracking",
+        "noise_cancellation": true,
+        "pan": 13,
+        "privacy": true,
+        "saturation": 60,
+        "sharpness": 54,
+        "shutter_us": 50,
+        "software_effects": {
+          "background_color": "#060e1a",
+          "background_image": null,
+          "intensity": 65,
+          "key_color": "#00ff00",
+          "key_tolerance": 70,
+          "mode": "bokeh",
+          "orientation": "identity",
+          "pause_areas": [],
+          "tracking_area": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "tracking_mode": "off"
+        },
+        "tilt": 1,
+        "tracking_speed": 5,
+        "white_balance_auto": 1,
+        "white_balance_temperature": 3536,
+        "zoom": 100
+      }
+    },
+    {
+      "name": "Scene 2",
+      "values": {
+        "anti_flicker": 3,
+        "audio_mode": "voice_focus",
+        "auto_exposure": true,
+        "brightness": 60,
+        "contrast": 53,
+        "exposure_compensation": 55,
+        "focus": 95,
+        "focus_auto": 1,
+        "framing": "half_body",
+        "gesture_zoom": true,
+        "hdr": true,
+        "hue": 0,
+        "iso": 250,
+        "mirror": false,
+        "mode": "normal",
+        "noise_cancellation": true,
+        "pan": 13,
+        "privacy": true,
+        "saturation": 60,
+        "sharpness": 54,
+        "shutter_us": 50,
+        "software_effects": {
+          "background_color": "#060e1a",
+          "background_image": null,
+          "intensity": 66,
+          "key_color": "#00ff00",
+          "key_tolerance": 70,
+          "mode": "bokeh",
+          "orientation": "identity",
+          "pause_areas": [],
+          "tracking_area": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "tracking_mode": "off"
+        },
+        "tilt": 1,
+        "tracking_speed": 5,
+        "white_balance_auto": 1,
+        "white_balance_temperature": 3491,
+        "zoom": 100
+      }
+    },
+    {
+      "name": "Scene 3",
+      "values": {
+        "anti_flicker": 3,
+        "audio_mode": "voice_focus",
+        "auto_exposure": true,
+        "brightness": 87,
+        "contrast": 60,
+        "exposure_compensation": 35,
+        "focus": 95,
+        "focus_auto": 1,
+        "framing": "half_body",
+        "gesture_zoom": true,
+        "hdr": true,
+        "hue": 0,
+        "iso": 160,
+        "mirror": false,
+        "mode": "tracking",
+        "noise_cancellation": true,
+        "pan": 10,
+        "privacy": true,
+        "saturation": 60,
+        "sharpness": 35,
+        "shutter_us": 100,
+        "software_effects": {
+          "background_color": "#060e1a",
+          "background_image": null,
+          "intensity": 88,
+          "key_color": "#00ff00",
+          "key_tolerance": 70,
+          "mode": "bokeh",
+          "orientation": "identity",
+          "pause_areas": [],
+          "tracking_area": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "tracking_mode": "off"
+        },
+        "tilt": -12,
+        "tracking_speed": 5,
+        "white_balance_auto": 1,
+        "white_balance_temperature": 3507,
+        "zoom": 115
+      }
+    }
+  ],
+  "version": 1
+}

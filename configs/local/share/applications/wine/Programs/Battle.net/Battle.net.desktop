@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Battle.net
+Exec=env "WINEPREFIX=/home/marc/Games/battlenet" wine "C:\\\\ProgramData\\\\Microsoft\\\\Windows\\\\Start Menu\\\\Programs\\\\Battle.net\\\\Battle.net.lnk"
+Type=Application
+StartupNotify=true
+Path=/home/marc/Games/battlenet/drive_c/Program Files (x86)/Battle.net
+Icon=1AC2_Battle.net Launcher.0
+StartupWMClass=battle.net launcher.exe

@@ -6,10 +6,10 @@ local omarchy_monitor_scale = 3
 
 hl.env("GDK_SCALE", tostring(omarchy_gdk_scale))
 
--- Keep every connected display active and let Hyprland arrange them dynamically.
-hl.monitor({ output = "eDP-1", mode = "preferred", position = "auto", scale = omarchy_monitor_scale })
-hl.monitor({ output = "DP-11", mode = "1920x1080@60", position = "auto", scale = omarchy_monitor_scale })
-hl.monitor({ output = "HDMI-A-1", mode = "1920x1080@60", position = "auto", scale = omarchy_monitor_scale })
+-- Arrange the external displays to match their physical left-to-right order.
+hl.monitor({ output = "eDP-1", mode = "preferred", position = "auto", scale = 3 })
+hl.monitor({ output = "desc:Hewlett Packard HP 27er 3CM73112YP", mode = "1920x1080@60", position = "1920x0", scale = 1.25 })
+hl.monitor({ output = "HDMI-A-1", mode = "1920x1080@60", position = "3456x0", scale = 1.25 })
 
 -- Configure a specific monitor.
 -- hl.monitor({ output = "DP-2", mode = "2560x1440@144", position = "0x0", scale = 1 })

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=OpenCode Desktop
+Exec=/home/marc/Downloads/opencode-desktop-linux-x86_64.AppImage
+Icon=applications-development
+Terminal=false
+Categories=Development;

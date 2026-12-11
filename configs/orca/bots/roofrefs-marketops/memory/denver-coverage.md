@@ -1,0 +1,7 @@
+# Denver coverage evidence
+
+The RoofRefs marketing team operating plan in Orca is the source for the weekday schedule, metrics and launch gate. Read it with `orca bot item show 2` and use Denver time. The launch gate requires at least three active roofers with verified target ZIPs, supported jobs and reachable request paths.
+
+- Check listing activity and the RoofRefs verification flag in the public contractor API. Atlas groups active records by listed city. Use both for inventory and candidate discovery. [Colorado inventory](https://roofrefs.com/api/contractors?state=CO&limit=50) · [Atlas aggregation](https://github.com/MilkoBalakchiev/roofrefs/blob/master/ops/tools/db.ts#L117)
+- Verify service ZIPs against an explicit published service area or dated contractor confirmation. Verify each proposed job against the roofer’s published services or confirmation. The RoofRefs quote form supplies the intake categories. [Intake categories](https://github.com/MilkoBalakchiev/roofrefs/blob/master/src/app/get-quotes/page.tsx#L12)
+- Use a public GET of the roofer’s contact page to check form reachability. Record the URL, result and date. GET establishes that the form opens. Use the state-filtered API for directory checks because ZIP searches can populate the production directory. [Contact page implementation](https://github.com/MilkoBalakchiev/roofrefs/blob/master/src/app/contractors/%5Bslug%5D/contact/page.tsx) · [ZIP search implementation](https://github.com/MilkoBalakchiev/roofrefs/blob/master/src/app/contractors/page.tsx#L25)

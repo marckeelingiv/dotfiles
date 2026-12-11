@@ -1,0 +1,14 @@
+# Conservative first backup: retain game installations, saves, mods and prefixes.
+/home/marc/.cache
+/home/marc/.local/share/Trash
+/home/marc/.npm/_cacache
+/home/marc/.local/share/Steam/steamapps/shadercache
+/home/marc/.local/share/Steam/steamapps/downloading
+/home/marc/.local/share/Steam/steamapps/temp
+/home/marc/.local/share/Steam/depotcache
+# Restores are recovery working copies, not new source data.
+/home/marc/Restored
+# User-approved exclusion: root-owned extracted application directory.
+/home/marc/squashfs-root
+# User-approved exclusion: unreadable, downloadable Battle.net helper executable.
+/home/marc/Games/battlenet/drive_c/ProgramData/Battle.net_components/battlenet_helpersvc/AgentHelper.exe

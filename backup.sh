@@ -73,6 +73,7 @@ RSYNC_EXCLUDES=(
     --exclude='zen/'
     --exclude='Cursor/'
     --exclude='cursor/'
+    --exclude='ai.opencode.desktop/'
     --exclude='VSCodium/'
     --exclude='Codex/'
     --exclude='gh/'

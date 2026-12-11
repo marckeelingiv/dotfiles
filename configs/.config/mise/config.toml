@@ -1,13 +1,5 @@
 [tools]
-claude = "latest"
 flutter = "latest"
-gemini = { version = "latest", allow_builds = ["@github/keytar", "node-pty"] }
-gh = "latest"
-node = "26.1.0"
-"npm:@xai-official/grok" = "latest"
-"npm:playwright" = "latest"
-opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
-pi = "latest"
+"npm:@moonshot-ai/kimi-code" = { version = "latest", minimum_release_age = "0s", lazy = true, lazy_bins = ["kimi"], auto_update = "4h" }
 
 [settings.upgrade]
-auto_prune = false

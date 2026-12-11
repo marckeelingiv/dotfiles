@@ -84,6 +84,7 @@ configs/home/.pi/agent/pi-subagents/last-seen-version.json
 rclone.conf
 configs/.config/rclone/
 configs/.config/orca/
+configs/.config/ai.opencode.desktop/
 configs/.config/obs-studio/plugin_config/obs-websocket/
 configs/.config/obs-studio/basic/profiles/*/service.json
 configs/home/.gemini/config/mcp_config.json

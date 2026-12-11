@@ -44,3 +44,7 @@ workon() {
 # Added by Antigravity CLI installer
 export PATH="/home/marc/.local/bin:$PATH"
 alias oc-fire='OPENCODE_CONFIG="$HOME/.config/opencode/fireworks.json" opencode'
+export OPENCODE_DISABLE_CLAUDE_CODE_SKILLS=1
+
+# opencode
+export PATH=/home/marc/.opencode/bin:$PATH

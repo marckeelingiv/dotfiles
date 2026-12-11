@@ -1,0 +1,39 @@
+EffectCraft unexpected-exit diagnostic
+Version: 0.25.1
+Platform: linux / x86_64
+Session: 173472-1796507668371407066
+The GUI control channel ended without its clean-exit marker.
+The exact cause is not established. GPU fallback, memory pressure and process exit are separate observations, not a proven causal chain.
+This report was saved locally; it was not sent anywhere.
+Detection UTC: 2026-12-05T21:54:51.236Z
+Observer started UTC: 2026-12-05T21:54:28.381Z
+Observed duration: 22855 ms
+Process observation: GUI still present when the control channel ended
+OS exit status: unavailable (not inferred from the control pipe)
+
+Memory evidence (1 s sampling; sampled maxima, not OS peaks):
+Target-present sampling attempts: 24
+GUI uptime at last target-present observation: 23 s
+Last target sampling attempt UTC: 2026-12-05T21:54:51.236Z
+Peak sampled resident bytes: 6851592192
+Peak sampled virtual bytes: 8967012352
+Minimum sampled system available RAM bytes: 8679952384
+System total RAM bytes at last sample: 32647270400
+Samples can miss short spikes or retain stale/zero readings when an OS query fails; per-field success is not exposed by sysinfo. Windows private commit is not GPU VRAM; on other platforms virtual memory is not physical RAM. System commit limit/usage and GPU memory budgets were not collected. No memory-pressure threshold establishes the cause of this incident.
+The memory observer does not collect process command lines, environments, documents, native dumps or system event logs. The existing session-log tail below may contain paths or other logged details; review it before sharing.
+
+Retained lifecycle observations (last 32; UTC is helper receipt time):
+2026-12-05T21:54:28.387Z backend source: default
+2026-12-05T21:54:28.694Z actual GPU backend: vulkan
+
+Recorded session log tail (last 65536 bytes at most; logging filters/size caps may omit later events):
+crash-report session 173472-1796507668371407066
+2026-12-05T21:54:28.375Z INFO  [main] effectcraft: effectcraft 0.25.1, log file /home/marc/.config/effectcraft/Logs/effectcraft.log
+2026-12-05T21:54:28.387Z INFO  [main] effectcraft::diagnostic_state: diagnostic observation: backend source: default
+2026-12-05T21:54:28.394Z INFO  [main] effectcraft: effectcraft 0.25.1: opening the window
+2026-12-05T21:54:28.694Z INFO  [main] effectcraft: graphics: AdapterInfo { name: "NVIDIA GeForce RTX 4060 Laptop GPU", vendor: 4318, device: 10400, device_type: DiscreteGpu, device_pci_bus_id: "0000:64:00.0", driver: "NVIDIA", driver_info: "615.78.08", backend: Vulkan, subgroup_min_size: 32, subgroup_max_size: 32, transient_saves_memory: Some(false), limit_bucket: None }
+2026-12-05T21:54:28.694Z INFO  [main] effectcraft::diagnostic_state: diagnostic observation: actual GPU backend: vulkan
+2026-12-05T21:54:28.761Z INFO  [main] effectcraft: app created; the window shows after its first frame
+2026-12-05T21:54:28.790Z INFO  [main] effectcraft: first frame drawn
+2026-12-05T21:54:28.852Z INFO  [main] effectcraft_ui_egui::app::gpu: GPU compositor: NVIDIA GeForce RTX 4060 Laptop GPU (Vulkan)
+2026-12-05T21:54:38.068Z WARN  [ec-preview-0] effectcraft_gpu: GPU upload cache full (1536 MB): evicting layer textures, which upload again when next used; a frame whose static layers exceed it re-uploads them every frame

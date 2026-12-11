@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=EffectCraft
+Exec=effectcraft %f
+TryExec=effectcraft
+Icon=ai.storyteller.effectcraft
+MimeType=application/x-effectcraft-project;
+NoDisplay=true

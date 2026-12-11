@@ -39,7 +39,7 @@ RSYNC_EXCLUDES=(
     --exclude='Google/AndroidStudio*/options/recentProjects.xml'
     --exclude='*.sock' --exclude='*.sock.*' --exclude='*.keystore'
     --exclude='*.bak' --exclude='*.bak.*' --exclude='*.log.previous'
-    --exclude='orca/' --exclude='rclone/' --exclude='cursor/' --exclude='Backups/' --exclude='Local State'
+    --exclude='orca/' --exclude='rclone/' --exclude='cursor/' --exclude='ai.opencode.desktop/' --exclude='Backups/' --exclude='Local State'
     --exclude='obs-studio/plugin_config/obs-websocket/' --exclude='obs-studio/basic/profiles/*/service.json'
     --exclude='obs-studio/profiler_data/' --exclude='obs-studio/plugin_config/rtmp-services/'
     --exclude='libreoffice/' --exclude='dconf/' --exclude='go/telemetry/' --exclude='browser-harness/telemetry.json'

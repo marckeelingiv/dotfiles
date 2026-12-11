@@ -1,0 +1,20 @@
+{
+  "source": "/home/marc",
+  "exclude_file": "/home/marc/.config/omarchy-time-machine/excludes.txt",
+  "retention": {
+    "daily": 7,
+    "weekly": 4,
+    "monthly": 12,
+    "yearly": 3
+  },
+  "destinations": [
+    {
+      "name": "goflex",
+      "display_name": "FreeAgent GoFlex",
+      "repository": "/run/media/marc/FreeAgent GoFlex Drive/Marc-Restic-Repository-2026",
+      "schedule": "*-*-* 03:00:00",
+      "pre_command": "test \"$(findmnt -n -o UUID --mountpoint '/run/media/marc/FreeAgent GoFlex Drive')\" = CC48236048234912",
+      "password_file": "/home/marc/.config/omarchy-time-machine/goflex.key"
+    }
+  ]
+}

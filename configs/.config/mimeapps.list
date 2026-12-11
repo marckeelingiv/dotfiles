@@ -59,6 +59,7 @@ x-scheme-handler/codex=chatgpt.desktop
 application/json=codium.desktop
 text/markdown=codium.desktop
 text/x-markdown=codium.desktop
+application/x-effectcraft-project=org.marccraft.EffectCraftProject.desktop
 
 [Added Associations]
 x-scheme-handler/http=zen-browser.desktop;

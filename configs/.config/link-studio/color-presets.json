@@ -1,0 +1,24 @@
+{
+  "default_index": null,
+  "presets": [
+    {
+      "name": "Color 1",
+      "values": {
+        "anti_flicker": 3,
+        "auto_exposure": true,
+        "brightness": 87,
+        "contrast": 60,
+        "exposure_compensation": 50,
+        "hdr": true,
+        "hue": 0,
+        "iso": 295,
+        "saturation": 60,
+        "sharpness": 35,
+        "shutter_us": 100,
+        "white_balance_auto": 1,
+        "white_balance_temperature": 3510
+      }
+    }
+  ],
+  "version": 1
+}
