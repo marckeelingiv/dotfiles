@@ -72,3 +72,38 @@ configs/home/.codex/thread-writer-locks/
 configs/home/.codex/vendor_imports/
 configs/home/.codex/visualizations/
 configs/home/.pi/agent/pi-subagents/last-seen-version.json
+
+# Secrets, credentials, and private keys
+*token*
+*secret*
+*credential*
+*.key
+*.pem
+*.p12
+*.pfx
+rclone.conf
+configs/.config/rclone/
+configs/.config/orca/
+configs/.config/obs-studio/plugin_config/obs-websocket/
+configs/.config/obs-studio/basic/profiles/*/service.json
+configs/home/.gemini/config/mcp_config.json
+configs/.config/gh/hosts.yml
+
+# Caches, application state, and raw databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.log
+*.jsonl
+Local State
+configs/.config/cursor/
+configs/.config/libreoffice/
+configs/.config/dconf/
+configs/.config/go/telemetry/
+
+# Sanitized Orca database snapshots
+!configs/orca/db/
+!configs/orca/db/profile-state.db
+!configs/orca/db/bot-items.sqlite
+!configs/orca/db/bot-work.sqlite
